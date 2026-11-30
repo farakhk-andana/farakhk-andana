@@ -1,7 +1,7 @@
 {
   "id": "./index.html",
-  "name": "فراخك عندنا - المتجر",
-  "short_name": "فراخك",
+  "name": "فراخك عندنا",
+  "short_name": "فراخك عندنا",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
